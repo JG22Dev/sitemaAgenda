@@ -78,4 +78,4 @@ El sistema viene con usuarios pre-cargados para testing:
 Este proyecto es de uso académico y educativo.
 
 ---
-Desarrollado por **[JG22DEV]**.
+Desarrollado por **[JG22DEV]** and **[HERNO]**. 
